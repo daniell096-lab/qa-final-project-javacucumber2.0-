@@ -18,8 +18,9 @@ Feature: Login
       | test@test.com | gresit123 |
       | abc@test.com | parola123 |
 
-  Scenario: Register
+  Scenario: Register using Data Table
 
     When completeaza formularul:
       | First Name | Last Name | Email | Password |
       | Ion | Popescu | ion@test.com | pass123 |
+    Then formularul este completat cu succes

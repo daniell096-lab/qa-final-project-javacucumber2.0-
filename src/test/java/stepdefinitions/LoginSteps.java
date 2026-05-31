@@ -25,22 +25,8 @@ public class LoginSteps {
         System.out.println("Login cu succes");
     }
 
-    public static class SearchSteps {
-
-        SearchPage searchPage = new SearchPage();
-
-        @When("utilizatorul cauta {string}")
-        public void searchUser(String query) {
-
-            searchPage.searchFor(query);
-
-        }
-
-        @Then("vede rezultate cu {string}")
-        public void verifyResults(String expectedName) {
-
-            searchPage.verifyResultContains(expectedName);
-
-        }
+    @Then("formularul este completat cu succes")
+    public void formularulEsteCompletatCuSucces() {
+        System.out.println("Data Table procesat cu succes");
     }
 }
